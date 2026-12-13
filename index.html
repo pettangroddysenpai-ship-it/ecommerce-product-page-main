@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | E-commerce product page</title>
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <header class="header">
+      <div class="header-left">
+          <img class="menu-icon" src="images/icon-menu.svg" alt="Menu">
+          <a class="logo" href="#">Sneakers</a>
+          <nav class="navigation">
+              <ul>
+                  <li><a href="#">Collections</a></li>
+                  <li><a href="#">Men</a></li>
+                  <li><a href="#">Women</a></li>
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Contact</a></li>
+              </ul>
+          </nav>
+      </div>
+
+      <div class="header-right">
+          <a class="cart-link" href="#">
+              <img src="images/icon-cart.svg" alt="Cart">
+          </a>
+          <img class="avatar" src="images/image-avatar.png" alt="User profile">
+      </div>
+  </header>
+
+  <main class="product-page">
+    
+      <section class="gallery">
+        <div class="main-images">
+            <img src="images/image-product-1.jpg" alt="White sneakers">
+            <div class="previous">❮</div>
+            <div class="next">❯</div>
+        </div>
+        <div class="thumbnails">
+            <img class="thumbnail" src="images/image-product-1-thumbnail.jpg" alt="Sneaker thumbnail 1">
+            <img class="thumbnail" src="images/image-product-2-thumbnail.jpg" alt="Sneaker thumbnail 2">
+            <img class="thumbnail" src="images/image-product-3-thumbnail.jpg" alt="Sneaker thumbnail 3">
+            <img class="thumbnail" src="images/image-product-4-thumbnail.jpg" alt="Sneaker thumbnail 4">
+        </div>
+      </section>
+
+      <section class="product-details">
+          <p class="company-name">SNEAKER COMPANY</p>
+          <h1>Fall Limited Edition Sneakers</h1>
+          <p class="description">
+              These low-profile sneakers are your perfect casual wear companion.
+              Featuring a durable rubber outer sole, they’ll withstand everything
+              the weather can offer.
+          </p>
+
+          <div class="price-line">
+              <p class="current-price">$125.00</p>
+              <p class="discount">50%</p>
+              <p class="old-price">$250.00</p>
+          </div>
+
+          <div class="purchase-row">
+              <div class="quantity">
+                  <div class="minus">−</div>
+                  <div class="quantity-number">0</div>
+                  <div class="plus">+</div>
+              </div>
+              <a class="add-button" href="#">
+                  <img src="images/icon-cart.svg" alt="">
+                  Add to cart
+              </a>
+          </div>
+      </section>
+  </main>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Roddy Senpai</a>.
+  </footer>
+</body>
+</html>
